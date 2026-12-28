@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Pridvorul cu Dor, Botoșani</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,500&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f1e4;--card:#fffaf0;--ink:#32221a;--soft:#735f50;--main:#8f2d21;--on:#fff8ec;--line:#e3d3b8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d140f;--card:#2a1e17;--ink:#f5e9d6;--soft:#c2ad96;--main:#e8806a;--on:#2b0f08;--line:#46352a}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Mulish,system-ui,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05}
+h1{font-size:clamp(3.4rem,13vw,7rem)}h2{font-size:2.5rem;margin-bottom:22px;text-align:center}h3{font-size:1.6rem;color:var(--main)}
+a{color:var(--main)}
+nav{position:sticky;top:0;z-index:3;background:var(--bg);display:flex;gap:20px;padding:12px 20px;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;font-weight:700}
+#lang{margin-left:auto;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:0 10px;cursor:pointer}
+header,section{padding:56px max(20px,calc(50% - 470px))}
+header{text-align:center;padding-top:72px}
+header>*{animation:rise 1s both}header>:nth-child(2){animation-delay:.2s}header>:nth-child(3){animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}}
+header p{font:italic 500 1.6rem "Cormorant Garamond",Georgia,serif;color:var(--soft);margin:10px 0 28px}
+.stitch{height:24px;background:conic-gradient(from 45deg,var(--main) 25%,transparent 0 50%,var(--main) 0 75%,transparent 0) 0 0/24px 24px;opacity:.75;animation:slide 6s linear infinite}
+@keyframes slide{to{background-position:96px 0}}
+.arch{aspect-ratio:16/10;border-radius:240px 240px 12px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.panel{text-align:center;font-size:1.2rem;animation:rise .5s}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:18px}
+.tabs button{font:700 1rem Mulish,sans-serif;padding:9px 18px;border-radius:30px;border:1px solid var(--main);background:none;color:var(--main);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--main);color:var(--on)}
+.ph{aspect-ratio:4/3;position:relative;display:grid;place-items:center;background:var(--line);border:0;border-radius:14px;overflow:hidden;color:var(--soft);font:inherit;width:100%}
+.ph.arch{aspect-ratio:16/10;border-radius:240px 240px 12px 12px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}button.ph:hover img{transform:scale(1.07)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+label{display:grid;gap:4px;font-weight:700}
+input{font:inherit;width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn{font:700 1rem Mulish,sans-serif;text-align:center;text-decoration:none;padding:13px 24px;border-radius:40px;border:2px solid var(--main);background:var(--main);color:var(--on);cursor:pointer}
+.ghost{background:none;color:var(--main)}
+iframe{width:100%;height:320px;border:0;border-radius:14px;margin-top:16px}
+.bar{position:fixed;bottom:0;left:0;right:0;z-index:3;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.bar a{flex:1;max-width:260px}
+dialog{border:0;padding:0;background:none;margin:auto}dialog img{display:block;max-width:92vw;max-height:85vh}dialog::backdrop{background:#000d}
+.js .rv{opacity:0;transform:translateY(34px);transition:.8s}.js .rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><a href="#despre" data-en="About">Despre</a><a href="#meniu" data-en="Menu">Meniu</a><a href="#galerie" data-en="Gallery">Galerie</a><a href="#rezervare" data-en="Booking">Rezervare</a><a href="#contact" data-en="Contact">Contact</a><button id="lang" type="button">EN</button></nav>
+<div class="stitch" aria-hidden="true"></div>
+<header>
+<h1>Pridvorul cu Dor</h1>
+<p data-en="Tradition, taste and hospitality in Botoșani">Tradiție, gust și ospitalitate în Botoșani</p>
+<div class="ph arch">Fotografia principală<img src="foto1.jpg" alt="Pridvorul cu Dor" onerror="this.remove()"></div>
+</header>
+<section id="despre">
+<h2 class="rv" data-en="Come on in">Poftiți în pridvor</h2>
+<div class="grid">
+<div class="card rv"><h3 data-en="By the fireplace">Lângă șemineu</h3><p data-en="A cosy room for cold days.">O sală caldă pentru zilele reci.</p></div>
+<div class="card rv"><h3 data-en="Outdoors">Afară</h3><p data-en="Outdoor tables and free parking.">Mese afară și parcare gratuită.</p></div>
+<div class="card rv"><h3 data-en="Families">Familii</h3><p data-en="Kids’ menu and a child-friendly place.">Meniu pentru copii și loc prietenos pentru cei mici.</p></div>
+<div class="card rv"><h3 data-en="Dogs welcome">Cu patrupedul</h3><p data-en="Dogs are welcome inside and outside.">Câinii sunt bineveniți înăuntru și afară.</p></div>
+</div>
+</section>
+<section id="meniu">
+<h2 class="rv" data-en="On our table">La masa noastră</h2>
+<div class="tabs">
+<button type="button" aria-pressed="true" data-r="Gustări și preparate pe farfurii mici, de împărțit." data-t="Small plates to share." data-en="Starters">Gustări</button>
+<button type="button" aria-pressed="false" data-r="Preparate vegetariene și vegane." data-t="Vegetarian and vegan dishes." data-en="Vegetarian">Vegetarian</button>
+<button type="button" aria-pressed="false" data-r="Deserturi și cafea." data-t="Desserts and coffee." data-en="Desserts">Desert</button>
+<button type="button" aria-pressed="false" data-r="Vin, bere și cocktailuri." data-t="Wine, beer and cocktails." data-en="Drinks">Băuturi</button>
+</div>
+<div class="panel" id="panel">Gustări și preparate pe farfurii mici, de împărțit.</div>
+</section>
+<section id="galerie">
+<h2 class="rv" data-en="Gallery">Galerie</h2>
+<div class="grid">
+<button class="ph rv" type="button">Sala<img src="foto2.jpg" alt="Sala" onerror="this.remove()"></button>
+<button class="ph rv" type="button">Preparate<img src="foto3.jpg" alt="Preparate" onerror="this.remove()"></button>
+<button class="ph rv" type="button">Terasa<img src="foto4.jpg" alt="Terasa" onerror="this.remove()"></button>
+</div>
+</section>
+<section id="rezervare">
+<h2 class="rv" data-en="Book a table">Rezervă o masă</h2>
+<form id="f">
+<label><span data-en="Date">Data</span><input type="date" id="data" required></label>
+<label><span data-en="Time">Ora</span><input type="time" id="ora" required></label>
+<label><span data-en="Guests">Persoane</span><input type="number" id="n" min="1" value="2" required></label>
+<label><span data-en="Name">Nume</span><input id="name" required></label>
+<button class="btn" data-en="Send on WhatsApp">Trimite pe WhatsApp</button>
+</form>
+<p data-en="Your table is booked only after we confirm.">Masa este rezervată doar după confirmare.</p>
+</section>
+<section id="contact">
+<h2 class="rv">Contact</h2>
+<p>Strada Nicolae Iorga 7, 710200 Botoșani<br>0727 126 162<br><span data-en="Delivery, takeaway and card payments">Livrare, ridicare la pachet și plată cu cardul</span></p>
+<iframe title="Hartă" loading="lazy" src="https://maps.google.com/maps?q=47.7393779,26.665091&z=16&output=embed"></iframe>
+<p><small data-en="Demo page, awaiting the owner’s approval.">Pagină de probă, în așteptarea aprobării proprietarului.</small></p>
+</section>
+<div class="stitch" aria-hidden="true"></div>
+<div class="bar"><a class="btn" href="tel:+40727126162" data-en="Call now">Sună acum</a><a class="btn ghost" href="https://wa.me/40727126162" target="_blank" rel="noopener">WhatsApp</a></div>
+<dialog id="d"><img alt=""></dialog>
+<script>
+const $=id=>document.getElementById(id),all=s=>document.querySelectorAll(s);
+let en=false;
+function panel(){const b=document.querySelector('.tabs [aria-pressed=true]');$('panel').textContent=en?b.dataset.t:b.dataset.r}
+all('.tabs button').forEach(b=>b.onclick=()=>{all('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));panel()});
+$('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'ro';$('lang').textContent=en?'RO':'EN';
+all('[data-en]').forEach(e=>{e.dataset.ro??=e.textContent;e.textContent=en?e.dataset.en:e.dataset.ro});panel()};
+const d=new Date();$('data').min=new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$('f').onsubmit=e=>{e.preventDefault();const a=$('data').value,o=$('ora').value,n=$('n').value,m=$('name').value;
+const t=en?`Hello! I am ${m}. I would like a table on ${a} at ${o}, guests: ${n}.`:`Bună ziua! Sunt ${m}. Aș dori o masă pe ${a}, la ora ${o}, persoane: ${n}.`;
+window.open('https://wa.me/40727126162?text='+encodeURIComponent(t),'_blank')};
+all('button.ph').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');if(i){$('d').querySelector('img').src=i.src;$('d').showModal()}});
+$('d').onclick=()=>$('d').close();
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{threshold:.1});all('.rv').forEach(e=>o.observe(e))}
+</script>
+</body>
+</html>
